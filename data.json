@@ -1,0 +1,39 @@
+{
+  "images": [
+    { "rarity": "common", "labelPool": ["lonely", "quiet", "still"] },
+    { "rarity": "common", "labelPool": ["waiting", "late", "across"] },
+    { "rarity": "common", "labelPool": ["through", "between", "almost"] },
+    { "rarity": "common", "labelPool": ["stop", "held", "not yet"] },
+    { "rarity": "common", "labelPool": ["glow", "signal", "flicker"] },
+    { "rarity": "common", "labelPool": ["surface", "dissolve", "holding"] },
+    { "rarity": "common", "labelPool": ["under", "hidden", "barely"] },
+    { "rarity": "common", "labelPool": ["ahead", "further", "after"] },
+    { "rarity": "common", "labelPool": ["inside", "left", "quiet"] },
+    { "rarity": "common", "labelPool": ["people", "tourism", "blur"] },
+    { "rarity": "common", "labelPool": ["waiting", "passing", "dim"] },
+    { "rarity": "common", "labelPool": ["narrow", "near", "inside"] },
+    { "rarity": "common", "labelPool": ["cold", "quiet", "alone"] },
+    { "rarity": "common", "labelPool": ["blur", "fading", "beyond"] },
+    { "rarity": "common", "labelPool": ["distant", "hidden", "empty"] },
+    { "rarity": "common", "labelPool": ["deeper", "inside", "near"] },
+    { "rarity": "common", "labelPool": ["turn", "again", "waiting"] },
+    { "rarity": "common", "labelPool": ["after", "passed", "behind"] },
+    { "rarity": "common", "labelPool": ["lonely", "hollow", "still"] },
+
+    { "rarity": "rare", "labelPool": ["peek", "mirror", "back"] },
+    { "rarity": "rare", "labelPool": ["lipstick", "pink", "ash"] },
+    { "rarity": "ultraRare", "labelPool": [] }
+  ],
+
+  "emptyOops": ["oops"],
+  "emptyWords": ["crushed", "late", "void", "missed", "nothing"],
+
+  "interruptionTexts": [
+    "still here?",
+    "for something better?",
+    "even without enough.",
+    "you are still looking.",
+    "what exactly are you looking for?",
+    "was it worth it?"
+  ]
+}
